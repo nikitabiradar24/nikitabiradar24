@@ -29,14 +29,6 @@ With a background in AI and machine learning, I work as a Software Development E
 | ![n8n](https://img.shields.io/badge/n8n-7b2445?style=for-the-badge) ![ChromaDB](https://img.shields.io/badge/ChromaDB-5b416c?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-9b3357?style=for-the-badge) <br><br> A local PDF Q&A workflow; the demo links excerpts to sources. | ![React](https://img.shields.io/badge/React-7b2445?style=for-the-badge) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-5b416c?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-9b3357?style=for-the-badge) <br><br> A WhatsApp desk with AI-assisted replies. |
 
 
-## GitHub activity
-
-[Explore my contribution activity](https://github.com/nikitabiradar24#contribution-activity) and [all repositories](https://github.com/nikitabiradar24?tab=repositories).
-
-![Contributions in the last year](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fnikitabiradar24%3Fy%3Dlast&query=%24.total.lastYear&label=contributions%20in%20the%20last%20year&color=2e7d33)
-
-![GitHub contribution graph](https://ghchart.rshah.org/2e7d33/nikitabiradar24)
-
 ## Contact
 
 [![Email](https://img.shields.io/badge/Email-7b2445?logo=gmail&logoColor=white&style=for-the-badge)](mailto:biradarnikita812@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-7b2445?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/nikita-biradar/) [![Portfolio](https://img.shields.io/badge/Portfolio-7b2445?logo=vercel&logoColor=white&style=for-the-badge)](https://nikitabiradar.vercel.app) [![GitHub](https://img.shields.io/badge/GitHub-7b2445?logo=github&logoColor=white&style=for-the-badge)](https://github.com/nikitabiradar24)
