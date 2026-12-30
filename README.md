@@ -18,12 +18,6 @@ With a background in AI and machine learning, I work as a Software Development E
 
 ![Python, MySQL, React, Flask, FastAPI, TensorFlow, PyTorch, GitHub, VS Code, Cloudflare and Vercel](https://skillicons.dev/icons?i=python,mysql,react,flask,fastapi,tensorflow,pytorch,github,vscode,cloudflare,vercel)
 
-**Languages:** Python, SQL | **AI:** LangChain, RAG, LLMs, Hugging Face, Ollama, CrewAI and ChromaDB
-
-**Machine learning:** scikit-learn, TensorFlow, Keras, PyTorch | **Backend:** Flask, FastAPI, webhooks
-
-**Data & deployment:** MySQL, DuckDB, Cloudflare D1, React, Streamlit, GitHub, Vercel, Railway and Cloudflare Workers, Visual Studio Code and Codex
-
 ## Selected work
 
 | **DataCon** | [**Agentic RAG System**](https://github.com/nikitabiradar24/agentic-rag-system) |
